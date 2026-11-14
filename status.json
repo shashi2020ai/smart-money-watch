@@ -1,10 +1,17 @@
 {
- "checked_at": "2026-11-13T14:27:47+00:00",
- "content_hash": "1722cc1bb31a0cb6",
+ "checked_at": "2026-11-14T14:09:02+00:00",
+ "content_hash": "460094e82de2e08d",
  "in_filing_window": true,
  "managers": {
   "BP": {
    "filings": [
+    {
+     "accession": "0001061768-26-000015",
+     "cik": "0001061768",
+     "filed": "2026-11-13",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
     {
      "accession": "0001061768-26-000010",
      "cik": "0001061768",
@@ -172,6 +179,13 @@
   },
   "DC": {
    "filings": [
+    {
+     "accession": "0001193125-26-460252",
+     "cik": "0000200217",
+     "filed": "2026-11-13",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
     {
      "accession": "0001193125-26-349535",
      "cik": "0000200217",
@@ -857,6 +871,13 @@
   "WR": {
    "filings": [
     {
+     "accession": "0001172661-26-005033",
+     "cik": "0001387322",
+     "filed": "2026-11-13",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
+    {
      "accession": "0001172661-26-003733",
      "cik": "0001387322",
      "filed": "2026-08-14",
@@ -899,7 +920,6 @@
   {
    "missing": [
     "Situational Awareness",
-    "Whale Rock",
     "Light Street",
     "Lone Pine",
     "Coatue",
@@ -910,13 +930,11 @@
     "Viking Global",
     "TCI",
     "Harris (Oakmark)",
-    "Dodge & Cox",
     "Maverick",
-    "Berkshire Hathaway",
-    "Baupost"
+    "Berkshire Hathaway"
    ],
    "period": "2026-09-30",
-   "received": 4,
+   "received": 7,
    "total": 20
   },
   {
