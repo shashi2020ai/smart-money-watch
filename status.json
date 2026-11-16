@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-11-15T14:11:25+00:00",
- "content_hash": "460094e82de2e08d",
+ "checked_at": "2026-11-16T15:55:25+00:00",
+ "content_hash": "72427ae2e67613dc",
  "in_filing_window": true,
  "managers": {
   "BP": {
@@ -93,6 +93,13 @@
   "CO": {
    "filings": [
     {
+     "accession": "0000919574-26-007862",
+     "cik": "0001135730",
+     "filed": "2026-11-16",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
+    {
      "accession": "0000919574-26-005478",
      "cik": "0001135730",
      "filed": "2026-08-14",
@@ -139,6 +146,13 @@
   },
   "D1": {
    "filings": [
+    {
+     "accession": "0001172661-26-005159",
+     "cik": "0001747057",
+     "filed": "2026-11-16",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
     {
      "accession": "0001172661-26-003662",
      "cik": "0001747057",
@@ -751,6 +765,13 @@
   "TCI": {
    "filings": [
     {
+     "accession": "0001647251-26-000011",
+     "cik": "0001647251",
+     "filed": "2026-11-16",
+     "form": "13F-HR",
+     "period": "2026-09-30"
+    },
+    {
      "accession": "0001647251-26-000007",
      "cik": "0001647251",
      "filed": "2026-08-14",
@@ -922,19 +943,16 @@
     "Situational Awareness",
     "Light Street",
     "Lone Pine",
-    "Coatue",
-    "D1 Capital",
     "Pershing Square",
     "Point72",
     "Third Point",
     "Viking Global",
-    "TCI",
     "Harris (Oakmark)",
     "Maverick",
     "Berkshire Hathaway"
    ],
    "period": "2026-09-30",
-   "received": 7,
+   "received": 10,
    "total": 20
   },
   {
